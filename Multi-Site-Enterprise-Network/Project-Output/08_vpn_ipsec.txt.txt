@@ -1,0 +1,171 @@
+Router#show crypto ipsec sa
+
+interface: FastEthernet0/1
+    Crypto map tag: VPN-MAP, local addr 10.0.0.1
+
+   protected vrf: (none)
+   local  ident (addr/mask/prot/port): (192.168.10.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.40.0/255.255.255.0/0/0)
+   current_peer 10.0.0.2 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.1, remote crypto endpt.:10.0.0.2
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet0/1
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
+
+   local  ident (addr/mask/prot/port): (192.168.20.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.40.0/255.255.255.0/0/0)
+   current_peer 10.0.0.2 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.1, remote crypto endpt.:10.0.0.2
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet0/1
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
+
+   local  ident (addr/mask/prot/port): (192.168.30.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.40.0/255.255.255.0/0/0)
+   current_peer 10.0.0.2 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.1, remote crypto endpt.:10.0.0.2
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet0/1
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
+
+interface: FastEthernet1/0
+    Crypto map tag: VPN-BR2, local addr 10.0.0.5
+
+   protected vrf: (none)
+   local  ident (addr/mask/prot/port): (192.168.10.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.50.0/255.255.255.0/0/0)
+   current_peer 10.0.0.6 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.5, remote crypto endpt.:10.0.0.6
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet1/0
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
+
+   local  ident (addr/mask/prot/port): (192.168.20.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.50.0/255.255.255.0/0/0)
+   current_peer 10.0.0.6 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.5, remote crypto endpt.:10.0.0.6
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet1/0
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
+
+   local  ident (addr/mask/prot/port): (192.168.30.0/255.255.255.0/0/0)
+   remote  ident (addr/mask/prot/port): (192.168.50.0/255.255.255.0/0/0)
+   current_peer 10.0.0.6 port 500
+    PERMIT, flags={origin_is_acl,}
+   #pkts encaps: 0, #pkts encrypt: 0, #pkts digest: 0
+   #pkts decaps: 0, #pkts decrypt: 0, #pkts verify: 0
+   #pkts compressed: 0, #pkts decompressed: 0
+   #pkts not compressed: 0, #pkts compr. failed: 0
+   #pkts not decompressed: 0, #pkts decompress failed: 0
+   #send errors 0, #recv errors 0
+
+     local crypto endpt.: 10.0.0.5, remote crypto endpt.:10.0.0.6
+     path mtu 1500, ip mtu 1500, ip mtu idb FastEthernet1/0
+     current outbound spi: 0x0(0)
+
+     inbound esp sas:
+
+     inbound ah sas:
+
+     inbound pcp sas:
+
+     outbound esp sas:
+
+     outbound ah sas:
+
+     outbound pcp sas:
